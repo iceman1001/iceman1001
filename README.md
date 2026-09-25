@@ -8,7 +8,6 @@ Contributes quite a bit to open source projects
 
 
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=iceman1001.iceman1001)
-[![Iceman Channel Subscribers](https://img.shields.io/youtube/channel/subscribers/UCwukH1pDTWsv2DuT18dE1RA)](https://www.youtube.com/@iceman1001/)
 <br />
 
 ## Connect with me
