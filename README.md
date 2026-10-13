@@ -19,7 +19,7 @@ Contributes quite a bit to open source projects
 
 <br /><br /><br />
 
-[![Iceman's GitHub stats](https://github-readme-stats.vercel.app/api?username=iceman1001&show_icons=true&theme=calm)](https://github.com/anuraghazra/github-readme-stats)
+[![Iceman's GitHub stats](https://github-stats-extended.vercel.app/api?username=iceman1001&show_icons=true&theme=calm)](https://github.com/stats-organization/github-stats-extended)
 
 ## Tropies
 [![Iceman's Github trophies](https://github-profile-trophy.vercel.app/?username=iceman1001&theme=gruvbox&column=3)](https://github.com/ryo-ma/github-profile-trophy)
